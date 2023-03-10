@@ -24,21 +24,7 @@ The file projects.ts required the creation of multiple TypeScript interfaces to 
 The show-cert-from-superblock.ts required a simple cast of a variable of type unknown to String.
 The challenges.ts required to fix a variable name that conflicted with a global variable with same name declared on an upper scope. 
 
-submit the fix. 
+The commits can be seen here: https://github.com/pmelin/freeCodeCamp/commits/chore/cypress_ts_migration
+
+## submit the fix. 
 Link to be pull request: https://github.com/freeCodeCamp/freeCodeCamp/pull/49635
-
-
-
-    
-
-
-
-
-
-
-
-
-    source code files. List the names of the files and code fragments, directly and indirectly, involved with the issue.
-    design of the fix. Do a short UML diagram that helps illustrate how you plan to fix the problem. You may use one or all UML diagrams (classes, sequence, states, etc.)
-    fix source code. Describe the code you wrote to resolve the issue, packaging it as a patch file.
-    submit the fix. Submit the fix to the project as a pull request or a patch, depending on how it is supposed to submit fixes in your project.
